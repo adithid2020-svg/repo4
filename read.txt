@@ -1,3 +1,7 @@
 first line
 second line
+<<<<<<< HEAD
 fourth line
+=======
+third line
+>>>>>>> 6c07f87 (third line commit)
